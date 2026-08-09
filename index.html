@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Raihan Putra Andri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css?v=20260809">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div class="scroll-progress"></div>
+    <div class="cursor-glow"></div>
+
+    <header class="topbar">
+        <div class="container nav-shell">
+            <a href="#home" class="brand">Raihan<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content reveal">
+                <div class="hero-text">
+                    <div class="hero-badges">
+                        <span class="pill">Web Developer</span>
+                        <span class="pill">Designer</span>
+                        <span class="pill">UI/UX Enthusiast</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Halo <span class="gradient-text">Saya Raihan Putra Andri</span>
+                    </h1>
+                    <p class="hero-subtitle">Web Developer</p>
+                    <p class="hero-desc">
+                        Saya membangun website yang tidak hanya terlihat menarik, tetapi juga terasa modern,
+                        nyaman dipandang, dan mudah diingat. Di sini kamu bisa melihat karya-karya saya
+                        dalam bentuk portofolio.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="proyek.html" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> Lihat Proyek
+                        </a>
+                        <a href="https://wa.me/6283187871731" class="btn btn-secondary" target="_blank">
+                            <i class="fas fa-paper-plane"></i> Hubungi Saya
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image reveal">
+                    <div class="image-container">
+                        <img src="img/Raihan.jpg" alt="Foto Raihan" class="profile-img">
+                        <div class="image-glow"></div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/raihanputraandri-ops" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/raihanputr44_/" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@rehanwe39" target="_blank" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <p class="eyebrow">Tentang Saya</p>
+                    <h2 class="section-title left">Saya menggabungkan website portofolio</h2>
+                    <p class="about-copy">
+                        Saya fokus membangun web yang terlihat keren.
+                        Setiap elemen dibuat dengan tujuan agar orang yang melihatnya merasa nyaman dan tertarik.
+                    </p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="about-list">
+                        <div class="about-item">
+                            <i class="fas fa-bolt"></i>
+                            <span>Desain yang terasa modern</span>
+                        </div>
+                        <div class="about-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Struktur halaman yang rapi</span>
+                        </div>
+                        <div class="about-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Siap tampil baik di desktop maupun hp</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <i class="fab fa-html5"></i>
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-server"></i>
+                    <h3>Backend</h3>
+                    <p>Node.js</p>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-database"></i>
+                    <h3>Database</h3>
+                    <p>MySQL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Saran atau Masukan</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item reveal">
+                        <i class="fas fa-envelope"></i>
+                        <span>raihanputraandri@smkwikrama.sch.id</span>
+                    </div>
+                    <div class="contact-item reveal">
+                        <i class="fas fa-phone"></i>
+                        <span>+62 831 8787 1731</span>
+                    </div>
+                    <div class="contact-item reveal">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Bogor, Indonesia</span>
+                    </div>
+                </div>
+                <form class="contact-form reveal">
+                    <input type="text" placeholder="Nama Lengkap" required>
+                    <input type="email" placeholder="email@contoh.com" required>
+                    <textarea placeholder="Pesan kamu..." rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    <div id="chatArea" class="chat-area"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
